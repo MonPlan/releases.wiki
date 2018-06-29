@@ -1,0 +1,1 @@
+MonPlan is currently planned for maintenance between 8am and 12pm on Wednesday 4th July and 8am and 12pm on Friday 6th July. Users may not be able to access MonPlan during this period.
